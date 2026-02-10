@@ -1,17 +1,17 @@
 Task 2: Stock Price Prediction - DevelopersHub Corporation
 
-Task Objective
+Task Objective                                                                                                                                                                                                       
 The main objective of this task is to predict the next day’s closing price of a stock using historical stock data.
 Understanding short-term trends in stock prices is a fundamental skill in AI/ML pipelines, especially for financial forecasting.
 
-Specifically, this task focuses on:
-Fetching historical stock data from Yahoo Finance using Python.
-Preparing the dataset so that today’s features predict tomorrow’s closing price.
-Training regression models (Linear Regression and Random Forest) to make next-day predictions.
-Evaluating model performance using Mean Absolute Error (MAE).
-Visualizing actual vs predicted prices to assess prediction accuracy.
+Specifically, this task focuses on:                                                                                                                                                                                  
+1.Fetching historical stock data from Yahoo Finance using Python.
+2.Preparing the dataset so that today’s features predict tomorrow’s closing price.
+3.Training regression models (Linear Regression and Random Forest) to make next-day predictions.
+4.Evaluating model performance using Mean Absolute Error (MAE).
+5.Visualizing actual vs predicted prices to assess prediction accuracy.
 
-Dataset Used
+Dataset Used                                                                                                                                                                                                         
 Name: Apple (AAPL) stock data
 Source: Yahoo Finance (via Python yfinance library)
 Time Period: 2020-01-01 to 2024-01-01
@@ -26,7 +26,7 @@ Volume
 Target:
 Next day Close price
 
-Models Applied
+Models Applied                                                                                                                                                                                                       
 Linear Regression: Simple regression model to predict continuous values.
 Random Forest Regressor (optional): Non-linear ensemble model that often gives more accurate predictions.
 
