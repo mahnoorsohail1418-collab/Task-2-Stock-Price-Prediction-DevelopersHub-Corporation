@@ -5,12 +5,12 @@ The main objective of this task is to predict the next day’s closing price of 
 Understanding short-term trends in stock prices is a fundamental skill in AI/ML pipelines, especially for financial forecasting.
 
 Specifically, this task focuses on:                                                                                                                                                                                  
-1.Fetching historical stock data from Yahoo Finance using Python.
-2.Preparing the dataset so that today’s features predict tomorrow’s closing price.
-3.Training regression models (Linear Regression and Random Forest) to make next-day predictions.
-4.Evaluating model performance using Mean Absolute Error (MAE).
-5.Visualizing actual vs predicted prices to assess prediction accuracy.
-
+1.Fetching historical stock data from Yahoo Finance using Python.                                                                                                                                                    
+2.Preparing the dataset so that today’s features predict tomorrow’s closing price.                                                                                                                                   
+3.Training regression models (Linear Regression and Random Forest) to make next-day predictions.                                                                                                                     
+4.Evaluating model performance using Mean Absolute Error (MAE).                                                                                                                                                      
+5.Visualizing actual vs predicted prices to assess prediction accuracy.                                                                                                                                                
+ 
 Dataset Used                                                                                                                                                                                                         
 Name: Apple (AAPL) stock data
 Source: Yahoo Finance (via Python yfinance library)
@@ -68,7 +68,7 @@ Calculated Mean Absolute Error (MAE) to measure average prediction error.
 9. Visualization
 Plotted Actual vs Predicted next-day closing prices to see model performance visually.
 
-Key Results and Findings
+Key Results and Findings                                                                                                                                                                                             
 1.Prediction Accuracy:
 MAE for Linear Regression ~1.6 USD (example from output)
 Random Forest often performs slightly better due to capturing non-linear trends.
@@ -81,7 +81,7 @@ Small gaps indicate minor errors, larger gaps occur during sudden market changes
 Open, High, Low, and Volume provide useful information for predicting next-day Close price.
 The model works well for short-term trends but cannot capture sudden, unexpected market events.
 
-Insights
+Insights                                                                                                                                                                                                             
 Short-term stock price prediction using historical prices is feasible but has limitations due to market volatility.
 The Random Forest model can capture more complex patterns than Linear Regression.
 Data preparation (shifting the Close column, removing last row) is essential for proper model training.
